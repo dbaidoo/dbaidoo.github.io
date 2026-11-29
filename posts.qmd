@@ -23,7 +23,7 @@ title-block-style: none
 <section class="cv-section" id="conferences"><h2>Recent and Upcoming Conferences</h2>
 <ul class="news">
 <li><span class="news-date">Oct 2026</span><span>Presented a poster at the <strong>Statistics and Biostatistics Graduate Student Poster Session</strong>, The Ohio State University, Columbus, OH</span></li>
-<li><span class="news-date">Aug 2026</span><span>Attended the <strong>Joint Statistical Meetings (JSM)</strong>, received the <strong>Norman Beery Memorial Scholarship</strong> at the American Statistical Association President Speech &amp; Award Night, and won 3rd Place in the Best Contributed Poster Award (Biopharmaceutical Section), Boston, MA</span></li>
+<li><span class="news-date">Aug 2026</span><span>Attended the <strong>Joint Statistical Meetings (JSM)</strong>, received the <strong>Norman Beery Memorial Scholarship</strong> at the American Statistical Association President Speech &amp; Award Night, and won the Best Contributed Poster Award (Biopharmaceutical Section), Boston, MA</span></li>
 <li><span class="news-date">July 2026</span><span>Attended the <strong>Teaching Statistical Thinking with GAISE Workshop</strong>, Curry College, Milton, MA</span></li>
 <li><span class="news-date">Sept 2025</span><span>Received a travel award for the <strong>South Central Topology Conference IV</strong>, Texas A&amp;M University, College Station, TX</span></li>
 <li><span class="news-date">Aug 2025</span><span>Presented a poster at the <strong>Statistics in Pharmaceuticals (SIP) Conference</strong>, University of Connecticut, CT</span></li>
