@@ -1,6 +1,6 @@
 ---
 pagetitle: "Dennis Baidoo | Biostatistics PhD Student, The Ohio State University"
-description-meta: "Dennis Baidoo is a Biostatistics Ph.D. student in the Division of Biostatistics, College of Public Health, at The Ohio State University."
+description-meta: "Dennis Baidoo is a Biostatistics Ph.D. student at The Ohio State University working on missing data, multiple imputation, selection bias, surveys, observational studies, and clinical trials."
 image: "files/images/Dennis_Headshot.JPG"
 canonical-url: "https://dbaidoo.github.io/"
 title-block-style: none
@@ -25,8 +25,42 @@ aliases:
   <div class="cols">
     <h2>About Me</h2>
     <div class="prose">
-      <p>Thank you for visiting my website!</p>
-      <p>I earned my M.S. in Statistics from the <a href="https://www.unm.edu/" target="_blank" rel="noopener">University of New Mexico</a> and my B.Sc. double major in Mathematics and Statistics from the <a href="https://www.ug.edu.gh/" target="_blank" rel="noopener">University of Ghana</a>. My academic journey reflects a commitment to applying statistical thinking and rigorous methodology to generate meaningful insights and support evidence-based decision-making.</p>
+      <p>I am a Biostatistics Ph.D. student and University Fellow in the <a href="https://cph.osu.edu/biostatistics" target="_blank" rel="noopener">Division of Biostatistics</a>, <a href="https://cph.osu.edu/" target="_blank" rel="noopener">College of Public Health</a>, at <a href="https://www.osu.edu/" target="_blank" rel="noopener">The Ohio State University</a>. My research interests center on statistical methods for incomplete and non-representative data, including missing data, multiple imputation, and selection bias, with applications to surveys, observational studies, and clinical trials, including group-randomized trials. I am especially interested in how these methods support credible real-world evidence and the generalization of trial results to the populations they are meant to serve.</p>
+      <p>My applied work spans cancer survival and genomics, including a paper in <a href="https://doi.org/10.1371/journal.pone.0348390" target="_blank" rel="noopener"><em>PLOS One</em></a> on angiogenesis heterogeneity in breast cancer, along with work on adaptive Phase I dose-finding designs. Before Ohio State, I earned an M.S. in Statistics from the <a href="https://www.unm.edu/" target="_blank" rel="noopener">University of New Mexico</a>, where I received the Excellence in Teaching Award, and a B.Sc. in Mathematics and Statistics from the <a href="https://www.ug.edu.gh/" target="_blank" rel="noopener">University of Ghana</a>. I am an American Statistical Association&ndash;accredited <a href="https://ww2.amstat.org/accreditation/roster.cfm" target="_blank" rel="noopener">Graduate Statistician (GStat)</a>.</p>
+    </div>
+  </div>
+  <div class="cols facts-row">
+    <span></span>
+    <div class="facts">
+      <div>
+        <h3>Interests</h3>
+        <ul>
+          <li>Missing data and multiple imputation</li>
+          <li>Selection bias and nonprobability samples</li>
+          <li>Survey sampling</li>
+          <li>Observational studies and causal inference</li>
+          <li>Clinical trials and group-randomized trials</li>
+          <li>Cancer survival analysis</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li>Ph.D. in Biostatistics<span class="sub">2031 (expected) &middot; The Ohio State University</span></li>
+          <li>M.S. in Statistics<span class="sub">2025 &middot; University of New Mexico</span></li>
+          <li>B.Sc. in Mathematics &amp; Statistics<span class="sub">2021 &middot; University of Ghana</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3><a href="Awards.html">Selected Awards</a></h3>
+        <ul>
+          <li>University Fellowship<span class="sub">2026 &middot; The Ohio State University</span></li>
+          <li>Best Contributed Poster Award<span class="sub">2026 &middot; ASA Biopharmaceutical Section, JSM</span></li>
+          <li>Norman Beery Memorial Scholarship<span class="sub">2026 &middot; American Statistical Association</span></li>
+          <li>Lester R. Curtin Award<span class="sub">2025 &middot; American Statistical Association</span></li>
+          <li>Biopharmaceutical Section Student Scholarship Award<span class="sub">2024 &middot; American Statistical Association</span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -62,17 +96,6 @@ aliases:
     <a class="area-row" href="publications.html"><span class="num">02</span><span class="area-title">Clinical Trials and Treatment Surveillance</span><span class="area-text">Adaptive Phase I dose-finding designs and Bayesian surveillance of treatments.</span></a>
     <a class="area-row" href="publications.html"><span class="num">03</span><span class="area-title">Spatial and Population Health</span><span class="area-text">Spatial patterns of cancer mortality and disease, and community-level determinants of health.</span></a>
     <a class="area-row" href="publications.html"><span class="num">04</span><span class="area-title">Forecasting Health Trends</span><span class="area-text">Time series models for lung cancer mortality and malaria trends.</span></a>
-  </div>
-</section>
-
-<section class="wrap section" id="journey">
-  <div class="cols">
-    <h2>My Academic Journey</h2>
-    <div class="entries">
-<article class="entry"><div class="entry-date">Aug 2026 – May 2031</div><div class="entry-body"><h4>Interdisciplinary Ph.D. in Biostatistics</h4><p class="meta">Division of Biostatistics, College of Public Health, The Ohio State University</p></div></article>
-<article class="entry"><div class="entry-date">Jan 2023 – May 2025</div><div class="entry-body"><h4>M.S. in Statistics</h4><p class="meta">University of New Mexico</p></div></article>
-<article class="entry"><div class="entry-date">Aug 2017 – Nov 2021</div><div class="entry-body"><h4>B.Sc. in Mathematics &amp; Statistics</h4><p class="meta">University of Ghana, Legon</p></div></article>
-    </div>
   </div>
 </section>
 
