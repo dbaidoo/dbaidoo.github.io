@@ -57,16 +57,6 @@ aliases:
   </ul>
 </section>
 
-<section class="wrap section" id="areas">
-  <div class="section-head"><h2>Research areas</h2><a class="more" href="publications.html">All papers</a></div>
-  <div class="area-rows">
-    <a class="area-row" href="publications.html"><span class="num">01</span><span class="area-title">Cancer Survival and Genomics</span><span class="area-text">Survival modeling and molecular subtypes in breast and lung cancer, including angiogenesis and KRAS mutation profiles.</span></a>
-    <a class="area-row" href="publications.html"><span class="num">02</span><span class="area-title">Clinical Trials and Treatment Surveillance</span><span class="area-text">Adaptive Phase I dose-finding designs and Bayesian surveillance of treatments.</span></a>
-    <a class="area-row" href="publications.html"><span class="num">03</span><span class="area-title">Spatial and Population Health</span><span class="area-text">Spatial patterns of cancer mortality and disease, and community-level determinants of health.</span></a>
-    <a class="area-row" href="publications.html"><span class="num">04</span><span class="area-title">Forecasting Health Trends</span><span class="area-text">Time series models for lung cancer mortality and malaria trends.</span></a>
-  </div>
-</section>
-
 <section class="wrap section" id="beyond">
   <div class="cols">
     <h2>Beyond Research</h2>
