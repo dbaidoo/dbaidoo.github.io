@@ -182,6 +182,9 @@ figure.photo figcaption { color: var(--muted); font-size: 0.9rem; line-height: 1
 /* home: beyond research */
 .beyond { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 32px; align-items: start; }
 .beyond figure.photo { margin: 0; }
+.beyond > div { display: flex; flex-direction: column; align-self: stretch; }
+.beyond > div > .spirit { margin-top: auto; margin-bottom: -14px; align-self: flex-start; }
+.beyond > div > p:not(.spirit) { margin-bottom: 28px; }
 
 .quote-wrap { padding-bottom: 36px; }
 
